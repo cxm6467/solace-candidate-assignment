@@ -1,4 +1,11 @@
-const config = {
+import "dotenv/config";
+import { defineConfig } from "drizzle-kit";
+
+if (!process.env.DATABASE_URL) {
+  throw new Error("DATABASE_URL environment variable is not set.");
+}
+
+export default defineConfig({
   dialect: "postgresql",
   schema: "./src/db/schema.ts",
   dbCredentials: {
@@ -6,6 +13,4 @@ const config = {
   },
   verbose: true,
   strict: true,
-};
-
-export default config;
+});

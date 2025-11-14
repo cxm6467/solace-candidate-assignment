@@ -111,6 +111,15 @@ const advocateData = [
     phoneNumber: 5557896543,
   },
   {
+    firstName: "Chris",
+    lastName: "Marasco",
+    city: "Rochester",
+    degree: "MSc",
+    specialties: specialties.slice(...randomSpecialty()),
+    yearsOfExperience: 8,
+    phoneNumber: 5858570319,
+  },
+  {
     firstName: "Laura",
     lastName: "Clark",
     city: "Dallas",
